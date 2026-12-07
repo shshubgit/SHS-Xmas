@@ -1,1 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shrewsbury High School Dining Room Screen</title>
 
+<style>
+html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    background: black;
+}
+
+#slideshow {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+</style>
+</head>
+
+<body>
+
+<img id="slideshow">
+<script>
+const images = [
+    "bg1.jpg",
+    "bg2.jpg",
+    "bg3.jpg",
+    "bg4.jpg",
+    "bg5.jpg",
+    "bg6.jpg",
+    "bg7.jpg",
+    "bg8.jpg",
+    "bg9.jpg",
+    "bg10.jpg",
+    "bg11.jpg",
+    "bg12.jpg",
+    "bg13.jpg",
+    "bg14.jpg",
+    "bg15.jpg"
+];
+
+let current = 0;
+document.getElementById("slideshow").src = images[0];
+    
+setInterval(() => {
+    current = (current + 1) % images.length;
+    document.getElementById("slideshow").src = images[current];
+}, 10000);
+
+</script>
+
+</body>
+</html>
